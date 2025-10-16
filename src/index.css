@@ -1,0 +1,37 @@
+:root{
+--bg: #0b1020;
+--card: #0f1724;
+--text: #e6eef8;
+--muted: #9aa7bf;
+--accent: #7dd3fc;
+}
+:root[data-theme='light']{
+--bg: #f6f9fc;
+--card: #ffffff;
+--text: #0b1020;
+--muted: #5b6b7a;
+--accent: #0ea5e9;
+}
+*{box-sizing:border-box}
+body,html,#root{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial}
+body{
+	background: linear-gradient(135deg, var(--bg), #101726 100%);
+	color: var(--text);
+	min-height: 100vh;
+	transition: background 0.3s;
+}
+.page{max-width:1100px;margin:28px auto;padding:20px}
+.header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.header h1{margin:0;font-size:20px}
+.controls .btn{background:none;border:1px solid rgba(255,255,255,0.06);padding:6px 10px;border-radius:8px;color:var(--text);cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+.card-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.card-title{font-size:13px;color:var(--muted)}
+.card-value{font-weight:700;font-size:18px}
+.card-body{height:70px}
+.footer{margin-top:20px;text-align:center;color:var(--muted)}
+
+
+/* small responsive tweaks */
+@media (max-width:520px){.page{padding:12px}.card-value{font-size:16px}}
